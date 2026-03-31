@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>City Defender 3D - GTA Style</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+</head>
+<body>
+    <div id="main-menu" class="overlay">
+        <div class="menu-card">
+            <h1>STREET WARS</h1>
+            <div id="step-1">
+                <h2>Wähle dein Gerät</h2>
+                <button class="game-btn" onclick="setDevice('pc')">🖥️ PC (WASD + Maus)</button>
+                <button class="game-btn" onclick="setDevice('mobile')">📱 Handy (Touch)</button>
+            </div>
+            <div id="step-2" class="hidden">
+                <h2>Wähle den Modus</h2>
+                <button class="game-btn" onclick="startLevel('zombies')">🧟 Zombie Gasse</button>
+                <button class="game-btn" onclick="startLevel('parkour_human')">🏃 Mensch Parkour</button>
+                <button class="game-btn" onclick="startLevel('parkour_car')">🚗 Auto Parkour</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="hud" class="hidden">
+        <div class="hud-top">
+            <div class="stat-box">PUNKTE: <span id="score-val">0</span></div>
+            <div class="health-bar"><div id="hp-fill"></div></div>
+        </div>
+        <div id="crosshair">➕</div>
+    </div>
+
+    <div id="mobile-controls" class="hidden">
+        <div id="joystick-zone"></div>
+        <div id="btn-shoot">FEUER</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
